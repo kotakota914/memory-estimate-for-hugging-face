@@ -92,9 +92,8 @@ flowchart LR
   S[("chrome.storage.local")]
 
   T -- "1. URL, on icon click" --> P
-  P -- "2. request model info" --> A
-  A -- "3. parameter count and file sizes" --> P
-  P -- "4. calculate" --> E
+  P <-- "2. model info" --> A
+  P -- "3. calculate" --> E
   S -- "your memory size" --> P
 ```
 
