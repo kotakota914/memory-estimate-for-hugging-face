@@ -1,0 +1,72 @@
+{
+  "id": "openai-community/gpt2",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "library_name": "transformers",
+  "pipeline_tag": "text-generation",
+  "safetensors": {
+    "parameters": {
+      "F32": 137022720
+    },
+    "total": 137022720
+  },
+  "siblings": [
+    {
+      "rfilename": "64-8bits.tflite",
+      "size": 125162496
+    },
+    {
+      "rfilename": "64-fp16.tflite",
+      "size": 248269688
+    },
+    {
+      "rfilename": "64.tflite",
+      "size": 495791932
+    },
+    {
+      "rfilename": "README.md",
+      "size": 8092
+    },
+    {
+      "rfilename": "config.json",
+      "size": 665
+    },
+    {
+      "rfilename": "flax_model.msgpack",
+      "size": 497764120
+    },
+    {
+      "rfilename": "model.safetensors",
+      "size": 548105171
+    },
+    {
+      "rfilename": "onnx/decoder_model.onnx",
+      "size": 653665842
+    },
+    {
+      "rfilename": "onnx/decoder_model_merged.onnx",
+      "size": 655189339
+    },
+    {
+      "rfilename": "onnx/decoder_with_past_model.onnx",
+      "size": 653672649
+    },
+    {
+      "rfilename": "pytorch_model.bin",
+      "size": 548118077
+    },
+    {
+      "rfilename": "rust_model.ot",
+      "size": 702517648
+    },
+    {
+      "rfilename": "tf_model.h5",
+      "size": 497933648
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "size": 1355256
+    }
+  ]
+}

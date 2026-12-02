@@ -1,0 +1,57 @@
+{
+  "extName": { "message": "Memory Estimate for Hugging Face" },
+  "extDescription": {
+    "message": "See roughly how much memory a Hugging Face model needs to load, and whether it fits in yours. Unofficial."
+  },
+  "openModelHint": {
+    "message": "Open a model page on huggingface.co, then click this icon to see how much memory the model needs."
+  },
+  "loading": { "message": "Loading model info…" },
+  "errorNotFound": {
+    "message": "No public model was found for this page. It may be private or removed, or this may not be a model page."
+  },
+  "errorRateLimited": {
+    "message": "Hugging Face is limiting requests right now. Try again in a few minutes."
+  },
+  "errorServer": { "message": "Hugging Face returned an error ($1). Try again later." },
+  "errorNetwork": {
+    "message": "Could not reach Hugging Face. Check your connection and try again."
+  },
+  "errorBadResponse": { "message": "Hugging Face sent a response this extension cannot read." },
+  "noWeights": { "message": "No weight files were found in this repository." },
+  "gated": { "message": "Gated" },
+  "gatedNote": { "message": "Downloading the files requires access approval on Hugging Face." },
+  "memoryLabel": { "message": "Your memory" },
+  "memoryHelp": {
+    "message": "VRAM if you run on a GPU, otherwise RAM. Saved on this device only."
+  },
+  "parameters": { "message": "Parameters" },
+  "parametersUnknown": { "message": "Not listed" },
+  "hubFiles": { "message": "Weight files on the Hub" },
+  "hubFilesValue": { "message": "$1 in $2 files" },
+  "hubOneFile": { "message": "$1 in 1 file" },
+  "otherFormats": { "message": "other" },
+  "estimateTitle": { "message": "Estimated memory to load" },
+  "precFp32": { "message": "32-bit float" },
+  "precFp16": { "message": "16-bit float" },
+  "precInt8": { "message": "8-bit quantized" },
+  "precInt4": { "message": "4-bit quantized" },
+  "asPublished": { "message": "as published" },
+  "fileSize": { "message": "$1 file" },
+  "fileParts": { "message": "$1 in $2 parts" },
+  "fits": { "message": "Fits" },
+  "tooBig": { "message": "Too big" },
+  "enterMemory": { "message": "Enter your memory above to see what fits." },
+  "basisNoParameters": {
+    "message": "The Hub lists no parameter count for this model, so this is estimated from file size."
+  },
+  "basisQuantized": {
+    "message": "This repository is already quantized, so this is estimated from file size."
+  },
+  "basisGguf": {
+    "message": "Each GGUF file is one quantization of the model. Estimated from file size."
+  },
+  "disclaimer": {
+    "message": "Rough guide: weight size × 1.2. Working memory during inference is not included."
+  }
+}

@@ -1,0 +1,208 @@
+:root {
+  color-scheme: light dark;
+  --text: #1f1f1f;
+  --muted: #5f6368;
+  --line: #e0e3e7;
+  --bg: #ffffff;
+  --field: #f6f7f9;
+  --accent: #4338ca;
+  --fits: #137333;
+  --too-big: #c5221f;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e8eaed;
+    --muted: #9aa0a6;
+    --line: #3c4043;
+    --bg: #202124;
+    --field: #2a2b2f;
+    --accent: #a5b4fc;
+    --fits: #81c995;
+    --too-big: #f28b82;
+  }
+}
+
+/* hidden 属性は「表示しない」の指定。下で display を決めている要素(.chip など)でも必ず効くようにする */
+[hidden] {
+  display: none !important;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 12px 14px 14px;
+  font: 13px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+h2 {
+  margin: 10px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.note {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+#status.error {
+  color: var(--too-big);
+}
+
+/* メモリ量の入力欄: 左に見出し、右に数値と単位 */
+#memory {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+#memory span:first-child {
+  flex: 1;
+}
+
+#memoryInput {
+  width: 72px;
+  padding: 4px 6px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  color: var(--text);
+  background: var(--field);
+}
+
+#memoryInput:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+#memory + .small {
+  margin-top: 2px;
+}
+
+#result {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+#model {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.chip {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 6px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+#gatedNote {
+  margin-top: 2px;
+}
+
+/* 左に項目名、右に値を並べる表 */
+dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 12px;
+  margin: 8px 0 0;
+}
+
+dt {
+  color: var(--muted);
+}
+
+dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+#hubFormats {
+  margin: 0;
+  text-align: right;
+}
+
+/* 行数が多いとき(GGUF のリポジトリなど)は、一覧の中だけをスクロールさせる */
+ul {
+  max-height: 204px;
+  margin: 4px 0 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+/* 1行 = 左に名前と補足、中央に必要なメモリ、右に判定 */
+li {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  grid-template-areas: 'name size verdict' 'detail size verdict';
+  column-gap: 10px;
+  align-items: center;
+  padding: 5px 0;
+  border-top: 1px solid var(--line);
+}
+
+li:first-child {
+  border-top: 0;
+}
+
+.name {
+  grid-area: name;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.detail {
+  grid-area: detail;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.size {
+  grid-area: size;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.verdict {
+  grid-area: verdict;
+  min-width: 78px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.verdict.fits {
+  color: var(--fits);
+}
+
+.verdict.too-big {
+  color: var(--too-big);
+}

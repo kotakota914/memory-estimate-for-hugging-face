@@ -1,0 +1,48 @@
+{
+  "id": "meta-llama/Llama-3.1-8B-Instruct",
+  "private": false,
+  "gated": "manual",
+  "disabled": false,
+  "library_name": "transformers",
+  "pipeline_tag": "text-generation",
+  "safetensors": {
+    "parameters": {
+      "BF16": 8030261248
+    },
+    "total": 8030261248
+  },
+  "siblings": [
+    {
+      "rfilename": "README.md",
+      "size": 44044
+    },
+    {
+      "rfilename": "config.json",
+      "size": 855
+    },
+    {
+      "rfilename": "model-00001-of-00004.safetensors",
+      "size": 4976698672
+    },
+    {
+      "rfilename": "model-00002-of-00004.safetensors",
+      "size": 4999802720
+    },
+    {
+      "rfilename": "model-00003-of-00004.safetensors",
+      "size": 4915916176
+    },
+    {
+      "rfilename": "model-00004-of-00004.safetensors",
+      "size": 1168138808
+    },
+    {
+      "rfilename": "original/consolidated.00.pth",
+      "size": 16060617592
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "size": 9085657
+    }
+  ]
+}

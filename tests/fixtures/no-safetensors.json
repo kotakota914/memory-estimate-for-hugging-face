@@ -1,0 +1,18 @@
+{
+  "id": "facebook/fasttext-language-identification",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "library_name": "fasttext",
+  "pipeline_tag": "text-classification",
+  "siblings": [
+    {
+      "rfilename": "README.md",
+      "size": 7032
+    },
+    {
+      "rfilename": "model.bin",
+      "size": 1176355829
+    }
+  ]
+}

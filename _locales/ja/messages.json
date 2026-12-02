@@ -1,0 +1,59 @@
+{
+  "extName": { "message": "Memory Estimate for Hugging Face" },
+  "extDescription": {
+    "message": "Hugging Face のモデルの読み込みに必要なメモリの目安と、自分の環境に収まるかを表示します。非公式のツールです。"
+  },
+  "openModelHint": {
+    "message": "huggingface.co のモデルページを開いてからこのアイコンをクリックすると、必要なメモリの目安を表示します。"
+  },
+  "loading": { "message": "モデル情報を読み込んでいます…" },
+  "errorNotFound": {
+    "message": "このページに対応する公開モデルが見つかりませんでした。非公開か削除済みのモデル、またはモデルページ以外の可能性があります。"
+  },
+  "errorRateLimited": {
+    "message": "Hugging Face 側でアクセスが制限されています。数分待ってからもう一度お試しください。"
+  },
+  "errorServer": {
+    "message": "Hugging Face からエラー($1)が返されました。時間をおいてもう一度お試しください。"
+  },
+  "errorNetwork": {
+    "message": "Hugging Face に接続できませんでした。通信環境を確認して、もう一度お試しください。"
+  },
+  "errorBadResponse": { "message": "Hugging Face から、この拡張では読み取れない応答が返されました。" },
+  "noWeights": { "message": "このリポジトリには重みファイルが見つかりませんでした。" },
+  "gated": { "message": "利用申請が必要" },
+  "gatedNote": { "message": "ファイルのダウンロードには、Hugging Face での利用申請と承認が必要です。" },
+  "memoryLabel": { "message": "自分のメモリ" },
+  "memoryHelp": {
+    "message": "GPU で動かすなら VRAM、それ以外は RAM の量。この端末にだけ保存されます。"
+  },
+  "parameters": { "message": "パラメータ数" },
+  "parametersUnknown": { "message": "記載なし" },
+  "hubFiles": { "message": "Hub 上の重みファイル" },
+  "hubFilesValue": { "message": "$1($2 ファイル)" },
+  "hubOneFile": { "message": "$1(1 ファイル)" },
+  "otherFormats": { "message": "その他" },
+  "estimateTitle": { "message": "読み込みに必要なメモリの目安" },
+  "precFp32": { "message": "32ビット浮動小数点" },
+  "precFp16": { "message": "16ビット浮動小数点" },
+  "precInt8": { "message": "8ビット量子化" },
+  "precInt4": { "message": "4ビット量子化" },
+  "asPublished": { "message": "公開されている形式" },
+  "fileSize": { "message": "ファイル $1" },
+  "fileParts": { "message": "ファイル $1($2 分割)" },
+  "fits": { "message": "収まる" },
+  "tooBig": { "message": "収まらない" },
+  "enterMemory": { "message": "上の欄にメモリ量を入れると、収まるかどうかを表示します。" },
+  "basisNoParameters": {
+    "message": "Hub にパラメータ数の記載がないため、ファイルサイズから見積もっています。"
+  },
+  "basisQuantized": {
+    "message": "すでに量子化されたリポジトリのため、ファイルサイズから見積もっています。"
+  },
+  "basisGguf": {
+    "message": "GGUF は 1 ファイルが 1 種類の量子化です。ファイルサイズから見積もっています。"
+  },
+  "disclaimer": {
+    "message": "おおよその目安です(重みのサイズ × 1.2)。推論時の作業用メモリは含みません。"
+  }
+}

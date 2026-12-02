@@ -1,0 +1,34 @@
+{
+  "id": "unsloth/llama-3-8b-bnb-4bit",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "library_name": "transformers",
+  "pipeline_tag": "text-generation",
+  "safetensors": {
+    "parameters": {
+      "F32": 486912,
+      "BF16": 1050939392,
+      "U8": 7197503082
+    },
+    "total": 8248929386
+  },
+  "siblings": [
+    {
+      "rfilename": "README.md",
+      "size": 28244
+    },
+    {
+      "rfilename": "config.json",
+      "size": 1249
+    },
+    {
+      "rfilename": "model.safetensors",
+      "size": 5702746405
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "size": 9085698
+    }
+  ]
+}
